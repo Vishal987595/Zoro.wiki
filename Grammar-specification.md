@@ -5,8 +5,8 @@
 file: [statements] ENDMARKER
 
 ### GENERAL STATEMENTS
-statements: statement+ ';'
-block: simple_stmt+
+statements: statement';' statements
+block: simple_stmt ';' block
 
 statement:
 - simple_stmt
@@ -51,9 +51,9 @@ function_call:
 > `funcname 'of' '(' parameters ')'`
 
 parameters:
-> expression+ ','
+> expression ','
 
-expression: simple_stmt+\
+expression: simple_stmt';'\
 funcname: identifiers
 
 
