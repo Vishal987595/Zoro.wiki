@@ -1,2 +1,2 @@
-Zoro programming language
-Compilers project
+**Zoro programming language**
+CS 327: Compilers project
